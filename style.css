@@ -1,0 +1,123 @@
+body{
+    background-color: rgb(200, 195, 195);
+}
+div.header{
+    height:100px;
+ background-color:#F5F5F5;
+    text-align: center;
+    padding: 20px;
+    margin: 15px;
+    border-bottom: 2px solid #7979e6;
+}
+
+    div.pages{
+    height:auto;
+    background-color: rgb(202, 235, 224);
+    text-align: center;
+    margin:15px;
+    padding: 15px;
+    border: 1px solid #aaffaa;
+
+    }
+    a{
+          height: auto;
+    background-color: #ffffff;
+    border: 0.5px solid rgb(59, 85, 235);
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    margin:  15px;
+    padding: 8px;
+        
+    }
+    div.intro{
+         height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+
+    }
+    div.imp {
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+div.footer {
+    height: 50px;
+    background-color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+div.i {
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+div.ii {
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+div.iii {
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+a.i {
+    height: auto;
+    background-color: #ffffff;
+    border: 0.5px solid rgb(59, 85, 235);
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    margin: 0 15px;
+    padding: 8px;
+}
+
+div.a {
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+div.b {
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #aaaaff;
+}
+
+a.ii {
+    height: auto;
+    background-color: #ffffff;
+    border: 0.5px solid rgb(59, 85, 235);
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    margin: 0 15px;
+    padding: 8px;
+}
+
+
+
+
+
